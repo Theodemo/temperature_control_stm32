@@ -4,6 +4,8 @@ Release/
 .metadata/
 RemoteSystemsTempFiles/
 *.launch
+# command-line build (firmware/IPS_Asserv/Makefile)
+build/
 *.o
 *.d
 *.su
@@ -13,16 +15,18 @@ RemoteSystemsTempFiles/
 *.bin
 *.hex
 
-# Python
+# KiCad local state and backups
+*.kicad_prl
+*-backups/
+fp-info-cache
+*.lck
+_autosave-*
+
+# Python / Jupyter
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .venv/
-
-# ROS 2 / colcon
-build/
-install/
-log/
 
 # OS / editors
 .DS_Store
